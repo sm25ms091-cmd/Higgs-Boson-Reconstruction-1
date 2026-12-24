@@ -104,7 +104,7 @@ The cuts below are reference working points to study. They are based on the ATLA
 |---|---|---|
 | Trigger | `trigP == True` | Keeps events that passed the photon trigger. |
 | Photon identification | Both stored photons pass tight ID | Keeps photon candidates that satisfy the tight identification criteria. |
-| Transverse momentum | Both photons have \(p_T > 25\,\mathrm{GeV}\) | Removes candidates with lower transverse momentum. If the CSV is in MeV, the condition is `pT > 25000`. |
+| Transverse momentum | Both photons have \(p_T > 25GeV\) | Removes candidates with lower transverse momentum. If the CSV is in MeV, the condition is `pT > 25000`. |
 | Pseudorapidity | Both photons have \(|\eta| < 2.37\) | Restricts photons to the chosen detector acceptance. |
 | Transition region | Reject \(1.37 < |\eta| < 1.52\) | Avoids the barrel/end-cap transition region in this reference selection. |
 | Track isolation | Both have \(p_{T,\mathrm{cone30}}/p_T < 0.065\) | Selects photons with less nearby track activity. |
